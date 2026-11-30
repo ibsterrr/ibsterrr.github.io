@@ -49,6 +49,7 @@
   .ctas{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
   .beta-note{margin-top:12px;font-size:14px;color:var(--soft);font-weight:600}
   .beta-note[hidden]{display:none}
+  .freeweek{margin-top:14px;font-size:15px;color:var(--ink);font-weight:700}
   .facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;color:var(--soft);font-weight:600;font-size:15px}
   .facts span{display:inline-flex;align-items:center;gap:7px}
   .facts svg{width:18px;height:18px;stroke:var(--aqua3);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
@@ -107,6 +108,21 @@
   .new .txt{padding:20px 22px 24px}
   .new h3{margin:0 0 8px;font-size:20px;line-height:1.2}
   .new p{margin:0;color:var(--soft);font-size:15.5px}
+
+  .plusmark{display:inline-block;vertical-align:middle;background:var(--pink-soft);color:var(--pink);font-weight:800;font-size:11px;letter-spacing:.6px;padding:3px 8px;border-radius:999px;margin-left:6px;line-height:1.3}
+  /* Lotl+ */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px;max-width:900px;margin-left:auto;margin-right:auto}
+  @media (max-width:760px){.plans{grid-template-columns:1fr}}
+  .plan{background:var(--card);border-radius:28px;padding:32px 30px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(20,53,52,.06)}
+  .plan.plus{border:2px solid var(--pink);box-shadow:0 18px 40px rgba(214,79,120,.14)}
+  .plan h3{margin:0 0 4px;font-size:26px}
+  .plan .price{font-weight:800;font-size:18px;margin:0 0 4px}
+  .plan .sub{color:var(--soft);font-size:15px;margin:0 0 20px}
+  .plan ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .plan li{display:flex;gap:10px;font-size:16px;align-items:flex-start}
+  .plan li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;margin-top:8px;background:#3fb6b0}
+  .plan.plus li::before{background:var(--pink)}
+  .week{text-align:center;max-width:620px;margin:28px auto 0;color:var(--soft);font-size:16px}
   .news-note{text-align:center;color:var(--soft);font-size:14px;margin:30px auto 0;max-width:520px}
 
   /* privacy band */
@@ -164,12 +180,13 @@
     <div>
       <span class="eyebrow">For iPhone</span>
       <h1>A little friend that grows with <span>how you live</span>.</h1>
-      <p class="sub">Lotl is an axolotl in a pond on your iPhone. Look after yourself, and Lotl and its pond flourish, a little more every day.</p>
+      <p class="sub">Lotl is an axolotl in a pond on your iPhone. Drink less, sleep better, move more, and watch a little pond come alive. Look after yourself, and Lotl and its pond flourish, a little more every day.</p>
       <div class="ctas">
         <a class="btn btn-dark get" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9c-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span class="get-words">Coming soon to the App Store</span></a>
         <a class="btn btn-ghost" href="#how">How it works ↓</a>
       </div>
       <p class="beta-note" hidden>Open the beta on your iPhone. It uses Apple's free TestFlight app.</p>
+      <p class="freeweek">Free to start. Every new Lotl gets its first 7 days with everything.</p>
     </div>
     <div class="hero-art">
       <div class="halo"></div>
@@ -186,15 +203,15 @@
     <h2 class="center">Your day shows up in the pond</h2>
     <p class="lead center">No forms and no telling-off. Just a little life that reflects how you're looking after yourself.</p>
     <div class="steps">
-      <div class="step"><span class="num">01</span>
+      <div class="step">
         <div class="icon" style="background:var(--aqua-soft)"><svg viewBox="0 0 24 24" style="stroke:#2b9a9c"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></div>
-        <h3>Live your day</h3><p>Choose what you'd like to work on: less alcohol or sugar, better sleep, more movement, calm. Lotl reads your steps and sleep from Apple Health.</p></div>
-      <div class="step"><span class="num">02</span>
+        <h3>Live your day</h3><p>Choose what you'd like to work on: less alcohol or sugar, better sleep, more movement, calm. Lotl reads your steps and sleep from Apple Health. One goal is free; every goal at once comes with Lotl+.</p></div>
+      <div class="step">
         <div class="icon" style="background:#e5f1fb"><svg viewBox="0 0 24 24" style="stroke:#3a86c8"><path d="M12 2.7s-6 6.6-6 11.3a6 6 0 0 0 12 0C18 9.3 12 2.7 12 2.7z"/></svg></div>
-        <h3>Watch your pond</h3><p>Good days clear the water and grow new plants overnight. Lotl grows up, earns colours and markings, and moves into new homes.</p></div>
-      <div class="step"><span class="num">03</span>
+        <h3>Watch your pond</h3><p>Good days clear the water and grow new plants overnight. Lotl grows up a little every day.</p></div>
+      <div class="step">
         <div class="icon" style="background:var(--pink-soft)"><svg viewBox="0 0 24 24" style="stroke:var(--pink)"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg></div>
-        <h3>Tell Lotl about your day</h3><p>Talk to Lotl in the evening. It listens, answers back and remembers what matters to you.</p></div>
+        <h3>Tell Lotl about your day<span class="plusmark">Lotl+</span></h3><p>Talk to Lotl in the evening. It listens, answers back and remembers what matters to you.</p></div>
     </div>
   </div>
 </section>
@@ -206,7 +223,7 @@
       <div>
         <span class="tag">Grows with you</span>
         <h2>From a bare pond to a magical one</h2>
-        <p>It starts as an egg in an almost empty pond. Every good day adds something you can see.</p>
+        <p>It starts as an egg in an almost empty pond. Every good day adds something you can see. Visitors, colours and markings come with Lotl+.</p>
         <ul class="ticks">
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#d7f2ee"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#2b9a9c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clear water, plants, coral and visitors that come and go</li>
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#d7f2ee"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#2b9a9c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Colours and markings that come from how you sleep, move and stay calm</li>
@@ -220,7 +237,7 @@
       <div>
         <span class="tag">Better together</span>
         <h2>Friends' Lotls come to visit</h2>
-        <p>Invite a friend and your Lotls can visit each other's ponds.</p>
+        <p>Invite a friend and your Lotls can visit each other's ponds. One friend at a time is free; races, lending and sleepovers come with Lotl+.</p>
         <ul class="ticks">
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fbe0ea"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#d6547a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Play together: race for pearls and chase the ball</li>
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fbe0ea"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#d6547a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Look after each other: lend a tired friend your night mask</li>
@@ -234,7 +251,7 @@
       <div>
         <span class="tag">Your day at a glance</span>
         <h2>See how today is going</h2>
-        <p>Rings for moving, sleep, calm, mood and your goals fill as the day goes, and the pond lights up with them.</p>
+        <p>Rings for moving, sleep, calm, your goals and how happy Lotl is fill as the day goes, and the pond lights up with them.</p>
         <ul class="ticks">
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fbecc6"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#c98a12" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Flower buds open by Lotl's home as you meet your goals</li>
           <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fbecc6"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#c98a12" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>A golden hour when every ring is strong</li>
@@ -247,28 +264,65 @@
 
 <section id="new" style="padding-top:0">
   <div class="wrap">
-    <p class="kicker">New in Lotl</p>
-    <h2 class="center">New in your pond</h2>
-    <p class="lead center">Fresh in the latest beta.</p>
+    <p class="kicker">There's more</p>
+    <h2 class="center">Little things to discover</h2>
+    <p class="lead center">The longer you keep a Lotl, the more it shows you.</p>
     <div class="news">
       <article class="new">
-        <div class="pic"><img src="img/new-away.jpg" alt="Lotl at the glass telling a story: a whale swims behind it and the words say it sang to Lotl" loading="lazy" width="750" height="1000"></div>
-        <div class="txt"><span class="soon">New</span><h3>While you were away</h3><p>Back after a few days? Lotl rushes to the glass with little stories from its pond: a whale sang, a friend's Lotl dropped by, the first snow fell. Then it shows you the treasures it kept for you. Nothing is lost.</p></div>
+        <div class="pic top"><img src="img/new-above.jpg" alt="Looking down into the pond from above: Lotl and visiting Lotls swimming over the sand beside a beach ball" loading="lazy" width="750" height="1000"></div>
+        <div class="txt"><h3>Look in from above</h3><p>Lay your iPhone flat and the view swings over to look straight down into the pond, like peering into a real one.</p></div>
       </article>
       <article class="new">
-        <div class="pic top"><img src="img/new-above.jpg" alt="Looking down into the pond from above: Lotl and visiting Lotls swimming over the sand beside a beach ball" loading="lazy" width="750" height="1000"></div>
-        <div class="txt"><span class="soon">New</span><h3>Look in from above</h3><p>Lay your iPhone flat and the view swings over to look straight down into the pond, like peering into a real one.</p></div>
+        <div class="pic"><img src="img/new-away.jpg" alt="Lotl at the glass telling a story: a whale swims behind it and the words say it sang to Lotl" loading="lazy" width="750" height="1000"></div>
+        <div class="txt"><h3>While you were away<span class="plusmark">Lotl+</span></h3><p>Back after a few days? Lotl rushes to the glass with little stories from its pond: a whale sang, a friend's Lotl dropped by, the first snow fell. Then it shows you the treasures it kept for you. Nothing is lost.</p></div>
       </article>
       <article class="new">
         <div class="pic"><img src="img/new-play.jpg" alt="Lotl and a friend playing ball with a duck floating on the water" loading="lazy" width="750" height="1000"></div>
-        <div class="txt"><span class="soon">New</span><h3>Play in the moment</h3><p>Little games with visitors: toss the ball up to the duck, pufferfish pong, a turtle ride, firefly lights. And Sit with Lotl, for a calm minute or a playful one, is always one tap away.</p></div>
+        <div class="txt"><h3>Play in the moment</h3><p><span class="plusmark">Lotl+</span> Little games with visitors: toss the ball up to the duck, pufferfish pong, a turtle ride, firefly lights. And Sit with Lotl, for a calm minute or a playful one, is always one tap away, free.</p></div>
       </article>
       <article class="new">
         <div class="pic"><img src="img/new-friends.jpg" alt="Two Lotls side by side at the glass, with the words: Sam's Lotl came over, we played ball" loading="lazy" width="750" height="1000"></div>
-        <div class="txt"><span class="soon">New</span><h3>Friends who really play</h3><p>Friends' Lotls come over to swim and play with yours, side by side in your pond. You choose what your friends can see.</p></div>
+        <div class="txt"><h3>Friends who really play<span class="plusmark">Lotl+</span></h3><p>Friends' Lotls come over to swim and play with yours, side by side in your pond. You choose what your friends can see.</p></div>
       </article>
     </div>
     
+  </div>
+</section>
+
+<section id="plus" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Lotl+</p>
+    <h2 class="center">Everything Lotl can be</h2>
+    <p class="lead center">Every new Lotl gets its first week with everything. No card needed. After that, Lotl stays free, or you can keep it all with Lotl+.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">Always</p>
+        <p class="sub">The heart of Lotl.</p>
+        <ul>
+          <li>Hatch Lotl and watch it grow up</li>
+          <li>One goal, with the evening answer</li>
+          <li>Clear water and your rings</li>
+          <li>Breathe with Lotl</li>
+          <li>One friend's Lotl over at a time</li>
+          <li>Support and Sit with me, always</li>
+        </ul>
+      </div>
+      <div class="plan plus">
+        <h3>Lotl+</h3>
+        <p class="price">7 days free, then from A$3.33 a month</p>
+        <p class="sub">A$39.99 a year, or A$6.99 a month. The app shows prices in your own currency.</p>
+        <ul>
+          <li>Every goal at once, your own habits and Screen Time</li>
+          <li>Lotl talks back and remembers</li>
+          <li>Friends over together, sleepovers and lending</li>
+          <li>Visitors and their games, new homes and the shop</li>
+          <li>Seasons, weather and a pond that keeps growing</li>
+          <li>Lotl's story: colours from your days and your history</li>
+        </ul>
+      </div>
+    </div>
+    <p class="week">Anything Lotl has grown or you've bought stays yours. Cancel any time in your iPhone's settings.</p>
   </div>
 </section>
 
@@ -288,7 +342,7 @@
 <div class="closing" id="closing">
   <img class="closing-face" src="img/lotl.png" alt="">
   <h2>Hatch your Lotl</h2>
-  <p>It starts as an egg. Where it goes is up to you.</p>
+  <p>It starts as an egg. Where it goes is up to you. Then invite a friend: your Lotls can visit each other.</p>
   <a class="btn btn-dark get" href="#"><span class="get-words">Coming soon to the App Store</span></a>
   <p class="beta-note" hidden>Open the beta on your iPhone. It uses Apple's free TestFlight app.</p>
 </div>
@@ -304,7 +358,7 @@
 <script>
   /* Where the buttons go: the App Store once Lotl is live, the TestFlight beta before that. Both empty: "Coming soon". */
   var APP_STORE = '';
-  var TESTFLIGHT = 'https://testflight.apple.com/join/NSAHpBD5';
+  var TESTFLIGHT = '';
   (function () {
     var url = APP_STORE || TESTFLIGHT;
     var long = APP_STORE ? 'Download on the App Store' : TESTFLIGHT ? 'Join the beta' : 'Coming soon to the App Store';

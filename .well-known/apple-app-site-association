@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["5D7XZHU939.au.net.ainative.lotl"],
+        "appIDs": ["5D7XZHU939.com.hellolotl.app", "5D7XZHU939.au.net.ainative.lotl"],
         "components": [
           { "/": "/invite/*", "comment": "Friend invitations open Lotl" }
         ]
